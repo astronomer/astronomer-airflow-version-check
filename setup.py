@@ -86,7 +86,7 @@ setup(
         "lazy_object_proxy~=1.3",
         "packaging>=20.0",
         'importlib_metadata;python_version<"3.9"',
-        "semver~=3.0.0",
+        "semver>=3.0.0,<4",
     ],
     setup_requires=["pytest-runner"],
     tests_require=[
